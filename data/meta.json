@@ -1,13 +1,13 @@
 {
-  "last_run": "2026-12-08T03:18:06.752561+00:00",
-  "total": 14,
+  "last_run": "2026-12-09T00:29:08.684296+00:00",
+  "total": 12,
   "positive": 1,
   "negative": 0,
-  "neutral": 13,
-  "mentions_tarro": 14,
-  "positive_pct": 7.1,
+  "neutral": 11,
+  "mentions_tarro": 12,
+  "positive_pct": 8.3,
   "negative_pct": 0.0,
   "by_platform": {
-    "YouTube": 14
+    "YouTube": 12
   }
 }
