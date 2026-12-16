@@ -13,55 +13,7 @@
     "sentiment": "neutral",
     "category": "其他",
     "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061396+00:00"
-  },
-  {
-    "id": "420b88e354a91ebf",
-    "platform": "YouTube",
-    "source_name": "YouTube",
-    "author": " 食客通",
-    "date": "2026-12-16",
-    "rating": null,
-    "text": "食客通－什么是餐饮人退休后的理想生活 ？",
-    "url": "https://www.youtube.com/watch?v=16AyS3pdG04",
-    "mentions_tarro": true,
-    "is_competitor": false,
-    "sentiment": "neutral",
-    "category": "其他",
-    "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061455+00:00"
-  },
-  {
-    "id": "17367d0858a9af92",
-    "platform": "YouTube",
-    "source_name": "YouTube",
-    "author": " 食客通",
-    "date": "2026-12-16",
-    "rating": null,
-    "text": "他们都是怎么解决餐馆漏单问题的？北美餐馆老板真实分享｜食客通",
-    "url": "https://www.youtube.com/watch?v=DFDfjmb_5j0",
-    "mentions_tarro": true,
-    "is_competitor": false,
-    "sentiment": "neutral",
-    "category": "其他",
-    "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061499+00:00"
-  },
-  {
-    "id": "d139bd9bae4352a6",
-    "platform": "YouTube",
-    "source_name": "YouTube",
-    "author": " 食客通",
-    "date": "2026-12-16",
-    "rating": null,
-    "text": "食客通－来美20年的餐饮人故事",
-    "url": "https://www.youtube.com/watch?v=Ibl4EMIEIAA",
-    "mentions_tarro": true,
-    "is_competitor": false,
-    "sentiment": "neutral",
-    "category": "其他",
-    "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061526+00:00"
+    "fetched_at": "2026-12-16T21:59:42.380049+00:00"
   },
   {
     "id": "ce729bee1087c265",
@@ -77,39 +29,39 @@
     "sentiment": "neutral",
     "category": "其他",
     "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061553+00:00"
+    "fetched_at": "2026-12-16T21:59:42.380110+00:00"
   },
   {
-    "id": "22cd6506ce9b6aaf",
+    "id": "17367d0858a9af92",
     "platform": "YouTube",
     "source_name": "YouTube",
     "author": " 食客通",
     "date": "2026-12-16",
     "rating": null,
-    "text": "食客通－ 为什么餐馆都选择使用我们的服务？",
-    "url": "https://www.youtube.com/watch?v=F8JA2wyiRCA",
+    "text": "他们都是怎么解决餐馆漏单问题的？北美餐馆老板真实分享｜食客通",
+    "url": "https://www.youtube.com/watch?v=DFDfjmb_5j0",
     "mentions_tarro": true,
     "is_competitor": false,
     "sentiment": "neutral",
     "category": "其他",
     "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061578+00:00"
+    "fetched_at": "2026-12-16T21:59:42.380151+00:00"
   },
   {
-    "id": "b2ac91e94a32b9cc",
+    "id": "420b88e354a91ebf",
     "platform": "YouTube",
     "source_name": "YouTube",
     "author": " 食客通",
     "date": "2026-12-16",
     "rating": null,
-    "text": "食客通－每周做足7天，全年不中断",
-    "url": "https://www.youtube.com/watch?v=YL9qx-bO_Hg",
+    "text": "食客通－什么是餐饮人退休后的理想生活 ？",
+    "url": "https://www.youtube.com/watch?v=16AyS3pdG04",
     "mentions_tarro": true,
     "is_competitor": false,
     "sentiment": "neutral",
     "category": "其他",
     "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061601+00:00"
+    "fetched_at": "2026-12-16T21:59:42.380180+00:00"
   },
   {
     "id": "fd89e2665743e51d",
@@ -125,7 +77,39 @@
     "sentiment": "positive",
     "category": "其他",
     "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061628+00:00"
+    "fetched_at": "2026-12-16T21:59:42.380204+00:00"
+  },
+  {
+    "id": "b2ac91e94a32b9cc",
+    "platform": "YouTube",
+    "source_name": "YouTube",
+    "author": " 食客通",
+    "date": "2026-12-16",
+    "rating": null,
+    "text": "食客通－每周做足7天，全年不中断",
+    "url": "https://www.youtube.com/watch?v=YL9qx-bO_Hg",
+    "mentions_tarro": true,
+    "is_competitor": false,
+    "sentiment": "neutral",
+    "category": "其他",
+    "manual": false,
+    "fetched_at": "2026-12-16T21:59:42.380227+00:00"
+  },
+  {
+    "id": "22cd6506ce9b6aaf",
+    "platform": "YouTube",
+    "source_name": "YouTube",
+    "author": " 食客通",
+    "date": "2026-12-16",
+    "rating": null,
+    "text": "食客通－ 为什么餐馆都选择使用我们的服务？",
+    "url": "https://www.youtube.com/watch?v=F8JA2wyiRCA",
+    "mentions_tarro": true,
+    "is_competitor": false,
+    "sentiment": "neutral",
+    "category": "其他",
+    "manual": false,
+    "fetched_at": "2026-12-16T21:59:42.380251+00:00"
   },
   {
     "id": "1d15d6a6a09ee618",
@@ -141,23 +125,23 @@
     "sentiment": "neutral",
     "category": "其他",
     "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061664+00:00"
+    "fetched_at": "2026-12-16T21:59:42.380291+00:00"
   },
   {
-    "id": "7afe8d79e08acf7b",
+    "id": "d139bd9bae4352a6",
     "platform": "YouTube",
     "source_name": "YouTube",
     "author": " 食客通",
     "date": "2026-12-16",
     "rating": null,
-    "text": "食客通－无限条电话线确保没有漏接来电",
-    "url": "https://www.youtube.com/watch?v=7vh_XyuMQ_A",
+    "text": "食客通－来美20年的餐饮人故事",
+    "url": "https://www.youtube.com/watch?v=Ibl4EMIEIAA",
     "mentions_tarro": true,
     "is_competitor": false,
     "sentiment": "neutral",
     "category": "其他",
     "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061686+00:00"
+    "fetched_at": "2026-12-16T21:59:42.380313+00:00"
   },
   {
     "id": "aabb59139d50c6d8",
@@ -173,7 +157,23 @@
     "sentiment": "neutral",
     "category": "其他",
     "manual": false,
-    "fetched_at": "2026-12-16T06:52:32.061723+00:00"
+    "fetched_at": "2026-12-16T21:59:42.380343+00:00"
+  },
+  {
+    "id": "25afcbf6dd5d889c",
+    "platform": "YouTube",
+    "source_name": "YouTube",
+    "author": " 食客通",
+    "date": "2026-12-16",
+    "rating": null,
+    "text": "使用食客通接电话，接单量暴涨- Wechat",
+    "url": "https://www.youtube.com/watch?v=INMnNszhd3Y",
+    "mentions_tarro": true,
+    "is_competitor": false,
+    "sentiment": "neutral",
+    "category": "其他",
+    "manual": false,
+    "fetched_at": "2026-12-16T21:59:42.380370+00:00"
   },
   {
     "id": "cc3775edd137628e",
@@ -189,6 +189,22 @@
     "sentiment": "neutral",
     "category": "其他",
     "manual": false,
-    "fetched_at": "2026-12-16T06:52:34.319347+00:00"
+    "fetched_at": "2026-12-16T21:59:44.760891+00:00"
+  },
+  {
+    "id": "00095d8ad9cd50cb",
+    "platform": "YouTube",
+    "source_name": "YouTube",
+    "author": "Go To Food ",
+    "date": "2026-12-16",
+    "rating": null,
+    "text": "The Dark Side of America's Most Famous Kitchen: Charlie Trotter's",
+    "url": "https://www.youtube.com/watch?v=p3rnQ26nJS0",
+    "mentions_tarro": false,
+    "is_competitor": true,
+    "sentiment": "neutral",
+    "category": "竞品提及",
+    "manual": false,
+    "fetched_at": "2026-12-16T21:59:44.761066+00:00"
   }
 ]
